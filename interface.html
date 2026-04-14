@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="interface.css">
+    <title>Format</title>
+    <script src="java.js"></script>
+</head>
+<body>  
+
+
+   <table class="t1">
+    <tr>
+        <td><img src="AUCA.jpeg" alt=""></td>
+        <td>HOME</td>
+        <td>APPLICATION</td>
+        <td>STUDENTS</td>
+        <td>MARKS</td>
+        <td>ACADEMICS</td>
+        </tr>
+   </table>
+
+
+        <table border="" class="t2">
+        <tr >
+        <td><img src="Result.jpeg" alt=""></td>
+        </tr>
+        </table>
+
+        
+        <table border="" class="s">
+            <tr>
+                <td class="t3"><img src="Cloud.jpeg" alt=""></td>
+                <td>
+                    <h3 class="r1">Teacher Management System - TMS</h3>
+                    <p>
+                        TMS provides an integrated solution for managing teacher data, promoting transparency, and enabling evidence-based decision making.
+                    </p>
+                    <h3 class="r1">Transforming Teacher Management in Rwanda</h3>
+                    <p>
+                        Rwanda’s trusted platform for efficient teacher management, centralizing recruitment, deployment, and career support to strengthen education nationwide.
+                    </p>
+                    <h3 class="r1">Comprehensive Teacher Management:</h3>
+                    <p>
+                        <ul>
+                            <li>Post Distribution</li>
+                            <li>Post Management</li>
+                            <li>Teacher Transfers</li>
+                            <li>Maternity Leave</li>
+                            <li>Scholarship Management</li>
+                            <li>Continuing Professional Development</li>
+                        </ul>
+                    </p>
+                </td>
+                <td class="s">
+                    <h3>CALCULATE STUDENTS MARKS:</h3>
+                    
+                        <form class="fo" action="Marks.php" method="post">
+<pre>
+  Student Names: <input type="text" name="n" id="na">
+
+    Roll Number: <input type="number" name="r" id="ro">
+
+     Department: <input type="text" name="d" id="de">
+
+CAT1 Marks / 30: <input type="number"  max="30" name="c1" id="c">
+
+CAT2 Marks / 30: <input type="number"  max="30" name="c2" id="ct">
+
+ FAT Marks / 40: <input type="number"  max="40" name="f" id="fa">
+                   <hr>
+   <input type="button" value="TOTAL" onclick="calcutate()"> <input type="button" value="AVERAGE" onclick="averagecalculate()"> <input type="button" value="DELETE" onclick="deletevalue()">
+
+     <div class="out">   <input type="text" id="total">   <input type="text" id="average">  <input type="text"> </div> <hr>
+    <input type="submit" value="SAVE IN DB"> <input type="submit" name="retrieve" value="RETRIEVE FROM DB"> <input type="button" value="PRINT" onclick="printf()">
+    </pre>                   
+</form>
+                    
+                </td>
+                <td class="t4"><img src="Exam.jpeg" alt=""></td>
+            </tr>
+    </tr>
+   </table> 
+</body> 
+</html>

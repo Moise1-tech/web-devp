@@ -1,0 +1,14 @@
+syntax of the css
+1. Selector
+2.Element properties
+3.Style values
+
+example 
+body{
+color: white;
+border: solid yellow
+} 
+how to insert code of css in html
+1. Inline 
+2. Internal
+3.External

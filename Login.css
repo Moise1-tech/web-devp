@@ -1,0 +1,33 @@
+.t1{
+    background-image: url(login\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 10%;
+    color: black;
+    border: solid #53530a 8px;
+    border-radius: 10px;
+}
+.t2{
+    background-image: url(back.jpg\ \(1\).jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 10%;
+    color: white;
+    border: solid #53530a 8px;
+    border-radius: 10px;
+}
+.t3{
+    border: solid black 20px;
+
+}
+.d1{
+    border:solid rgb(189, 182, 182) 8px;
+    
+
+}
+.d2{
+    border: solid rgb(189, 182, 182) 8px;
+}
+body{
+    margin-left: 20%;
+}
